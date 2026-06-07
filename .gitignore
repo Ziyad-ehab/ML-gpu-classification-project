@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+env/
+.env/
+*.env
+
+# Conda environment
+/envs/
+__pycache__/
+*.py[cod]
+
+# Data / images
+data/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.mp4
+*.csv
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+
+# OS
+.DS_Store
+Thumbs.db
