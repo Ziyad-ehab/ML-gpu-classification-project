@@ -18,15 +18,10 @@ Given an image of a dog, this model predicts its breed from **120 possible class
 Dog-Breed-Classification/
 ├── notebooks/
 │   └── Dog_breed_classification.ipynb   # Main notebook (EDA → Training → Evaluation)
-├── src/
-│   ├── data_pipeline.py                 # Image preprocessing & batch creation
-│   ├── model.py                         # Model architecture & training functions
-│   └── predict.py                       # Inference on test & custom images
 ├── models/                              # Saved .h5 model files (not tracked in git)
 ├── logs/                                # TensorBoard training logs
 ├── results/
 │   └── submission.csv                   # Kaggle submission file
-├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
