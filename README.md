@@ -31,9 +31,6 @@ Dog-Breed-Classification/
 └── README.md
 ```
 
-> **Note:** The `data/` folder (training images, test images) is excluded from this repository due to size. See the [Data](#-data) section for download instructions.
-
----
 
 ## 🧠 Model Architecture
 
@@ -185,11 +182,6 @@ Export: Kaggle submission CSV + saved .h5 model
 
 ---
 
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
 
 ## 🙋 Author
 
